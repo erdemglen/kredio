@@ -22,6 +22,26 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "tcmb-enflasyon-raporu-kasim-2026-yil-sonu-tahmini",
+    title:
+      "TCMB Enflasyon Raporu: yıl sonu tahmini %29,5'e, 2027 ara hedefi %21'e çıktı — Aralık'ta faiz indirimi hâlâ masada mı, kredi taksitine ne demek?",
+    description:
+      "Merkez Bankası 12 Kasım'daki yılın son Enflasyon Raporu'nda 2026 tahminini %28'den %29,5'e, 2027 ara hedefini %15'ten %21'e yükseltti; Karahan güncellemenin gevşeme sinyali olmadığını söyledi. Petrol ve gıda varsayımlarında ne değişti, ING ve Deutsche Bank neden hâlâ 10 Aralık'ta 100 baz puan indirim, Goldman Sachs neden sabit bekliyor, 6 Kasım haftası TCMB kredi faizleri ve olası bir indirimin konut, ihtiyaç ve taşıt taksitine etkisi — Kredio hesaplayıcısıyla.",
+    date: "2026-11-16",
+    readingMinutes: 6,
+    category: "Kredi",
+  },
+  {
+    slug: "tasit-kredisi-faiz-oranlari-kasim-2026",
+    title:
+      "Taşıt kredisi faiz oranları Kasım 2026: TCMB büyüme sınırını %3,5'e çıkardı, TEB ve Garanti %3,29'a indi — ama piyasa ortalaması Ekim'den bu yana yükseldi",
+    description:
+      "200.000 TL / 48 ay için 14 taşıt kredisi teklifi KKDF ve BSMV dahil: Vakıf Katılım %3,14, Kuveyt Türk %3,24, beş banka %3,29, QNB %4,72. Ekim'e göre ne değişti, piyasa ortalaması neden %3,61'den %3,76'ya çıktı, TCMB'nin 11 Kasım'da ihtiyaç ve taşıt kredilerinde sekiz haftalık büyüme sınırını gevşetmesi ne anlama geliyor, araç değerine göre kredi kademeleri ve vadeyi kısaltmanın toplam maliyete etkisi.",
+    date: "2026-11-16",
+    readingMinutes: 6,
+    category: "Kredi",
+  },
+  {
     slug: "kasim-2026-kira-artis-orani-aciklandi",
     title:
       "Kasım 2026 kira artış oranı %31,23 açıklandı: Ekim enflasyonu beklentiyi aştı (%2,58), Aralık tavanı için hesabımız ~%31,14",

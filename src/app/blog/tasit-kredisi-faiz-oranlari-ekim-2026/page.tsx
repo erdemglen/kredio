@@ -36,6 +36,18 @@ export default function Page() {
   return (
     <PostLayout post={getPost(SLUG)} sources={SOURCES}>
       <p>
+        <strong>Güncelleme (16 Kasım 2026):</strong>{" "}Vakıf Katılım %3,14
+        ile hâlâ en uygun teklif; TEB ve Garanti BBVA %3,29&apos;a, İş
+        Bankası %3,49&apos;a indi. Hesapkurdu piyasa ortalaması ise
+        %3,61&apos;den %3,76&apos;ya yükseldi. TCMB de 11 Kasım&apos;da
+        taşıt kredilerinde sekiz haftalık büyüme sınırını %3&apos;ten
+        %3,5&apos;e çıkardı. Güncel tablo için{" "}
+        <a href="/blog/tasit-kredisi-faiz-oranlari-kasim-2026">
+          Kasım 2026 taşıt kredisi
+        </a>{" "}
+        yazımıza bakın.
+      </p>
+      <p>
         Taşıt kredisi karşılaştırmasına bakan biri bu hafta en üstte %2,99
         ile Dünya Katılım&apos;ı görüyor. Ama o satır taşıt kredisi değil:
         Hesapkurdu&apos;nun taşıt sayfasında listelenen teklifin ürün adı

@@ -52,6 +52,18 @@ export default function Page() {
   return (
     <PostLayout post={getPost(SLUG)} sources={SOURCES}>
       <p>
+        <strong>Güncelleme (16 Kasım 2026):</strong>{" "}Merkez Bankası 12
+        Kasım&apos;daki Enflasyon Raporu&apos;nda 2026 yıl sonu tahminini
+        %28&apos;den %29,5&apos;e, 2027 ara hedefini %15&apos;ten %21&apos;e
+        yükseltti ve bunun gevşeme sinyali olmadığını söyledi. ING ve
+        Deutsche Bank 10 Aralık&apos;ta 100 baz puan indirim, Goldman Sachs
+        sabit bekliyor. Ayrıntılar{" "}
+        <a href="/blog/tcmb-enflasyon-raporu-kasim-2026-yil-sonu-tahmini">
+          Enflasyon Raporu
+        </a>{" "}
+        yazımızda.
+      </p>
+      <p>
         <strong>Güncelleme (9 Kasım 2026):</strong>{" "}Ekim enflasyonu
         aylık %2,58 ile anketlerin üst ucunun da üzerinde geldi, yıllık oran
         %29,77&apos;ye çıktı. Kurumların çoğu yine de 10 Aralık&apos;ta 100

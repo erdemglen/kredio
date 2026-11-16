@@ -336,6 +336,31 @@ export const RATE_HISTORY: RateSnapshot[] = [
     note:
       "TCMB politika faizi %36'da; sonraki PPK 10 Aralık, Enflasyon Raporu 12 Kasım'da. TÜİK'e göre Ekim'de TÜFE aylık %2,58 arttı (TCMB anketi %2,11, Matriks %2,40 bekliyordu); yıllık enflasyon %29,73'ten %29,77'ye çıktı, dört aylık düşüş durdu. Enerji %4,92 artarken hizmet enflasyonu aylık %2,15'ten %0,99'a indi; yıllık çekirdek C %28,28. TCMB ana eğilimin Ekim'de 'yataya yakın' seyrettiğini söyledi. Yİ-ÜFE aylık %1,65, yıllık %27,41. Kasım'da yenilenen kiraların yasal tavanı %31,23 (Ekim %31,49). Matriks derlemesinde dokuz kurumun yıl sonu TÜFE medyanı %29,8'e çıktı; Kuveyt Türk Yatırım, Tacirler, İş Yatırım, Ahlatcı ve İnfo 10 Aralık'ta 100 baz puan indirim (%35), Akbank, BBVA Research ve Goldman Sachs sabit bekliyor. Vitrinde değişiklik yine ihtiyaç kredisinde: GSPara ve Fenerpara 12 ay vadede %2,49 ile listenin başına girdi (24 ve 36 ayda %2,99); Enpara %2,79 (12-36 ay aynı), QNB %2,84; getirfinans %2,89'dan %3,29'a çıktı. Konut (Kuveyt Türk %2,87, Ziraat Bankası ve Ziraat Katılım %2,89) ve taşıt (Vakıf Katılım %3,14, Kuveyt Türk %3,24) vitrini değişmedi. Hesapkurdu piyasa ortalaması (6 Kasım) ihtiyaçta %3,37 ve konutta %3,52'de sabit, taşıtta %3,77'den %3,76'ya geriledi. Taşıt sayfasında önceki haftalarda en üstte görünen Dünya Katılım %2,99'luk konut ürünü satırı bu hafta listede yok. TCMB'nin 23 ve 30 Ekim haftalarına ait haftalık faiz verisini kaynaklarda yine bulamadık; son erişilen veri 16 Ekim haftası (konut %41,50, ihtiyaç %61,50, taşıt %43,63, TL mevduat %42,88).",
   },
+  {
+    date: "2026-11-16",
+    policyRate: 36,
+    konut: {
+      min: 2.87,
+      avg: 3.52,
+      source:
+        "Kuveyt Türk (en uygun, 1.000.000 TL / 120 ay, 16 Kasım), Hesapkurdu.com piyasa ortalaması (13 Kasım)",
+    },
+    ihtiyac: {
+      min: 2.49,
+      avg: 3.39,
+      source:
+        "GSPara ve Fenerpara (en uygun, 100.000 TL / 12 ay, 16 Kasım), Hesapkurdu.com piyasa ortalaması (13 Kasım)",
+    },
+    tasit: {
+      min: 3.14,
+      avg: 3.76,
+      source:
+        "Vakıf Katılım (en uygun taşıt finansmanı, 200.000 TL / 48 ay, 16 Kasım), Hesapkurdu.com piyasa ortalaması (13 Kasım)",
+    },
+    nextPpkDate: "2026-12-10",
+    note:
+      "TCMB politika faizi %36'da; sonraki PPK 10 Aralık. 12 Kasım'daki yılın son Enflasyon Raporu'nda 2026 yıl sonu enflasyon tahmini %28'den %29,5'e yükseltildi (2026 ara hedefi %24 korundu); 2027 ara hedefi %15'ten %21'e, 2028 ara hedefi %9'dan %13,5'e çekildi, 2029 için %9 belirlendi. Gerekçe: savaş kaynaklı enerji fiyatları ve gıda varsayımı (2026 ortalama petrol varsayımı 87,8'den 97,2 dolara, 2026 gıda enflasyonu varsayımı %28,5'ten %31,3'e). Karahan güncellemenin 'gevşeme sinyali taşımadığını' söyledi. Rapor sonrası ING ve Deutsche Bank 10 Aralık'ta 100 baz puan indirim (%35), Goldman Sachs sabit bekliyor. 11 Kasım'da TCMB (duyuru 2026-49) ihtiyaç ve taşıt kredilerinde sekiz haftalık büyüme sınırını %3'ten %3,5'e, KOBİ kredilerinde %5'ten %5,5'e, KOBİ dışı TL ticari kredilerde %2'den %2,5'e çıkardı; haberlere göre konut kredileri düzenlemenin dışında, yürürlük tarihi kaynaklarda belirtilmemiş. Vitrin: konut (Kuveyt Türk %2,87, Ziraat Bankası ve Ziraat Katılım %2,89) ve taşıt (Vakıf Katılım %3,14, Kuveyt Türk %3,24) liderleri değişmedi; taşıtta TEB ve Garanti BBVA %3,29'da (12 Ekim'de %3,39 ve %3,34). İhtiyaçta GSPara ve Fenerpara %2,49 ile önde; Odeabank %3,49'dan %3,19'a, Vakıfbank %4,73'ten %3,69'a, Türkiye Finans %3,59'dan %3,49'a, Şekerbank %4,10'dan %3,95'e indi; Akbank %3,39'dan %3,69'a, İş Bankası %3,88'den %4,08'e çıktı. Hesapkurdu piyasa ortalaması (13 Kasım) ihtiyaçta %3,37'den %3,39'a çıktı, konutta %3,52, taşıtta %3,76'da sabit. TCMB haftalık verisine göre 6 Kasım haftasında konut kredisi %41,33 (-16 baz puan), ihtiyaç %59,20 (+52 baz puan), taşıt %39,16 (-552 baz puan), TL ticari kredi %53,07 (+281 baz puan), TL mevduat %42,04 (-2 baz puan); baz puan değişimlerinden 30 Ekim haftası konut %41,49, ihtiyaç %58,68, taşıt %44,68 çıkıyor (16 Ekim: konut %41,50, ihtiyaç %61,50, taşıt %43,63). 23 Ekim haftası verisini hâlâ bulamadık.",
+  },
 ];
 
 export function latestRates(): RateSnapshot {

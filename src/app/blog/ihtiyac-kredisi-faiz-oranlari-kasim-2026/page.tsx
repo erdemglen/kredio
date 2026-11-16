@@ -47,6 +47,18 @@ export default function Page() {
   return (
     <PostLayout post={getPost(SLUG)} sources={SOURCES}>
       <p>
+        <strong>Güncelleme (16 Kasım 2026):</strong>{" "}GSPara ve Fenerpara
+        %2,49 ile listenin başında; Odeabank %3,19&apos;a, Vakıfbank
+        %3,69&apos;a indi, Akbank %3,69&apos;a, İş Bankası %4,08&apos;e
+        çıktı. Piyasa ortalaması (13 Kasım) %3,39. 12 Kasım&apos;daki
+        Enflasyon Raporu&apos;nda Merkez Bankası yıl sonu tahminini
+        %29,5&apos;e yükseltti; Aralık beklentileri için{" "}
+        <a href="/blog/tcmb-enflasyon-raporu-kasim-2026-yil-sonu-tahmini">
+          Enflasyon Raporu
+        </a>{" "}
+        yazımıza bakın.
+      </p>
+      <p>
         İhtiyaç kredisi vitrininde Kasım&apos;ın ilk haftasında yeni bir
         lider var: <strong>GSPara ve Fenerpara</strong>, 100.000 TL / 12 ay
         için aylık <strong>%2,49</strong>{" "}ile listenin başına girdi. Üç
