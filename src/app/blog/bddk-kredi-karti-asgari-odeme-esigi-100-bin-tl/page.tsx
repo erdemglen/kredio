@@ -42,6 +42,19 @@ export default function Page() {
   return (
     <PostLayout post={getPost(SLUG)} sources={SOURCES}>
       <p>
+        <strong>Güncelleme (23 Kasım 2026):</strong>{" "}BDDK 19 Kasım&apos;da
+        11605 sayılı kararla kademeleri yeniden değiştirdi: limiti
+        100.000-200.000 TL arasındaki kartlarda asgari ödeme %40&apos;tan
+        %30&apos;a indi; 100.000 TL ve altı %20, 200.000 TL üstü %40. Ayrıca
+        BDDK&apos;nın sitesinde 1 Ekim tarihli asgari ödeme kararı 11581
+        sayıyla listeleniyor; aşağıdaki metinde 11582 yazmıştık. Yeni
+        hesaplar için{" "}
+        <a href="/blog/kredi-karti-asgari-odeme-100-200-bin-tl-limit-yuzde-30">
+          yeni asgari ödeme yazımıza
+        </a>{" "}
+        bakın.
+      </p>
+      <p>
         BDDK, 1 Ekim 2026 tarihli ve 11582 sayılı kararıyla kredi kartlarında
         asgari ödeme tutarının belirlenmesinde kullanılan limit eşiğini{" "}
         <strong>50.000 TL&apos;den 100.000 TL&apos;ye</strong>{" "}çıkardı; karar 2

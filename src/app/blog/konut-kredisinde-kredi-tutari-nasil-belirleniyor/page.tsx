@@ -24,6 +24,20 @@ export default function Page() {
   return (
     <PostLayout post={getPost(SLUG)} sources={SOURCES}>
       <p>
+        <strong>Güncelleme (23 Kasım 2026):</strong>{" "}BDDK&apos;nın 19 Kasım
+        tarihli 11604 sayılı kararıyla kredi/değer oranındaki %75 azaltım
+        artık yalnızca kendisi, eşi ve 18 yaş altı çocuklarıyla birlikte en
+        az iki konutu olanlara uygulanıyor; tek konutu olanlar ikinci evde
+        tam oranlardan yararlanabiliyor. 11364 sayılı karar metnindeki tam
+        tabloyu (5 kademe, enerji sınıfı A-B, C ve diğer) yeni yazımıza
+        koyduk; karar metninde yapım yılına göre ayrı bir oran yer almıyor.
+        Ayrıntılar için{" "}
+        <a href="/blog/bddk-ikinci-konut-kredisi-yuzde-75-kurali-degisti">
+          ikinci konut kredisi yazımıza
+        </a>{" "}
+        bakın.
+      </p>
+      <p>
         Konut kredisi çekerken &quot;ne kadar kredi alabilirim&quot; sorusunun
         cevabı 2026 başına kadar büyük ölçüde evin birinci el mi ikinci el mi
         olduğuna bağlıydı. BDDK&apos;nın 30 Ocak 2026&apos;da yayımladığı

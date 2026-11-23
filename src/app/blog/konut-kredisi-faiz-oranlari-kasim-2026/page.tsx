@@ -36,6 +36,17 @@ export default function Page() {
   return (
     <PostLayout post={getPost(SLUG)} sources={SOURCES}>
       <p>
+        <strong>Güncelleme (23 Kasım 2026):</strong>{" "}Vitrin değişmedi:
+        Kuveyt Türk %2,87, Ziraat Bankası ve Ziraat Katılım %2,89; Hesapkurdu
+        ortalaması %3,52. BDDK ise 19 Kasım&apos;da tek konutu olanların ikinci
+        ev kredisindeki %75 kesintiyi kaldırdı; kesinti artık en az iki konutu
+        olanlara uygulanıyor. Ayrıntılar ve örnekler için{" "}
+        <a href="/blog/bddk-ikinci-konut-kredisi-yuzde-75-kurali-degisti">
+          ikinci konut kredisi yazımıza
+        </a>{" "}
+        bakın.
+      </p>
+      <p>
         Merkez Bankası 22 Ekim&apos;de politika faizini 100 baz puan indirdi,
         ama konut kredisi vitrini bunu neredeyse hiç fark etmedi. Kasım
         başında en uygun oran yine <strong>%2,87 ile Kuveyt Türk</strong>

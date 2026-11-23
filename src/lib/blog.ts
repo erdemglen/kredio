@@ -22,6 +22,26 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "bddk-ikinci-konut-kredisi-yuzde-75-kurali-degisti",
+    title:
+      "BDDK ikinci ev için konut kredisi kuralını değiştirdi: tek evi olan artık %90'a kadar kredi alabiliyor, %75 kesinti iki ve üzeri ev sahiplerine kaldı",
+    description:
+      "BDDK'nın 19 Kasım 2026 tarihli 11604 sayılı kararıyla konut kredisinde kredi/değer oranının %75 azaltılması yalnız kendisi, eşi ve 18 yaş altı çocuklarıyla birlikte en az iki konutu olanlara uygulanacak. 5 milyon TL'lik A sınıfı bir evde azami kredi 1.125.000 TL'den 4.500.000 TL'ye çıkıyor. Karar metninde ne var, hisseli tapu ve riskli yapı nasıl sayılıyor, peşinat ve taksit üzerinden örnekler — Kredio hesaplayıcısıyla.",
+    date: "2026-11-23",
+    readingMinutes: 6,
+    category: "Konut",
+  },
+  {
+    slug: "kredi-karti-asgari-odeme-100-200-bin-tl-limit-yuzde-30",
+    title:
+      "Kredi kartında asgari ödeme yine değişti: 100-200 bin TL limitli kartlarda %40'tan %30'a — aylık yük azalıyor, borç ne kadar uzuyor?",
+    description:
+      "BDDK'nın 19 Kasım 2026 tarihli 11605 sayılı kararıyla kredi kartı asgari ödemesi üç kademeye çıktı: 100.000 TL ve altı limitte %20, 100.000-200.000 TL'de %30, 200.000 TL üstünde %40. 150.000 TL borçta yalnız asgari ödeyenin faiz ve vergisi 20.818 TL'den 29.104 TL'ye, kapanış süresi 30 aydan 44 aya çıkıyor. Kim etkileniyor, ne zaman başlıyor, sabit ödeme ve ihtiyaç kredisi seçenekleri — Kredio hesaplayıcısıyla.",
+    date: "2026-11-23",
+    readingMinutes: 5,
+    category: "Kredi",
+  },
+  {
     slug: "tcmb-enflasyon-raporu-kasim-2026-yil-sonu-tahmini",
     title:
       "TCMB Enflasyon Raporu: yıl sonu tahmini %29,5'e, 2027 ara hedefi %21'e çıktı — Aralık'ta faiz indirimi hâlâ masada mı, kredi taksitine ne demek?",
