@@ -36,6 +36,16 @@ export default function Page() {
   return (
     <PostLayout post={getPost(SLUG)} sources={SOURCES}>
       <p>
+        <strong>Güncelleme (30 Kasım 2026):</strong>{" "}Vitrin Kasım sonunda
+        değişti: Akbank %3,15&apos;ten %2,85&apos;e inerek listenin başına
+        geçti, Garanti BBVA %3,13&apos;ten %2,99&apos;a indi; Hesapkurdu
+        ortalaması %3,45. Güncel tablo için{" "}
+        <a href="/blog/konut-kredisi-faiz-oranlari-kasim-sonu-2026">
+          Kasım sonu konut kredisi
+        </a>{" "}
+        yazımıza bakın.
+      </p>
+      <p>
         <strong>Güncelleme (23 Kasım 2026):</strong>{" "}Vitrin değişmedi:
         Kuveyt Türk %2,87, Ziraat Bankası ve Ziraat Katılım %2,89; Hesapkurdu
         ortalaması %3,52. BDDK ise 19 Kasım&apos;da tek konutu olanların ikinci

@@ -22,6 +22,26 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "aralik-2026-kira-artis-orani-ne-olacak",
+    title:
+      "Aralık 2026 kira artış oranı ne olacak? Hesabımız %31,13 diyor — Kasım enflasyonu ne gelirse gelsin tavan %31,09-31,24 aralığında",
+    description:
+      "Aralık'ta yenilenen kira sözleşmelerinin yasal tavanı 3 Aralık Perşembe açıklanacak Kasım enflasyonuyla belli olacak. TÜFE endeksinden kendi hesabımız: TCMB anketindeki %1,09 beklentiyle tavan %31,13. AA Finans ve Bloomberg HT beklentileri, senaryo tablosu, yıllık enflasyonun neden yeniden %30'u aşabileceği, 20.000-40.000 TL kiralar için tutarlar ve Ocak 2027 için ilk tahmin.",
+    date: "2026-11-30",
+    readingMinutes: 5,
+    category: "Konut",
+  },
+  {
+    slug: "konut-kredisi-faiz-oranlari-kasim-sonu-2026",
+    title:
+      "Konut kredisi faiz oranları Kasım sonu 2026: Akbank %2,85 ile listenin başına geçti, Garanti BBVA %2,99'a indi — ortalama %3,45'e geriledi",
+    description:
+      "1.000.000 TL / 120 ay için 13 bankanın 30 Kasım konut kredisi oranları, taksit ve toplam geri ödemeleri: Akbank %2,85, Kuveyt Türk %2,87, Ziraat %2,89, ICBC Turkey %3,83. Akbank'ın 0,30 puanlık indirimi 10 yılda 332 bin TL ediyor; en uygun ile ortalama arasındaki fark, vade seçimi, 10 Aralık faiz kararını beklemenin hesabı ve TCMB'nin haftalık verisi — Kredio hesaplayıcısıyla.",
+    date: "2026-11-30",
+    readingMinutes: 6,
+    category: "Konut",
+  },
+  {
     slug: "bddk-ikinci-konut-kredisi-yuzde-75-kurali-degisti",
     title:
       "BDDK ikinci ev için konut kredisi kuralını değiştirdi: tek evi olan artık %90'a kadar kredi alabiliyor, %75 kesinti iki ve üzeri ev sahiplerine kaldı",

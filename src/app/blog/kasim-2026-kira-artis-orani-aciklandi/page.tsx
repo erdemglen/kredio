@@ -46,6 +46,17 @@ export default function Page() {
   return (
     <PostLayout post={getPost(SLUG)} sources={SOURCES}>
       <p>
+        <strong>Güncelleme (30 Kasım 2026):</strong>{" "}TCMB&apos;nin Kasım
+        anketinde Kasım ayı TÜFE beklentisi %1,18&apos;den %1,09&apos;a
+        geriledi; AA Finans anketinde ortalama %1,13. Bu beklentiyle Aralık
+        tavanı için hesabımız ~%31,13 (aşağıdaki ~%31,14 yerine). Senaryolar
+        ve Ocak tahmini için{" "}
+        <a href="/blog/aralik-2026-kira-artis-orani-ne-olacak">
+          Aralık kira artış oranı ne olacak?
+        </a>{" "}
+        yazımıza bakın.
+      </p>
+      <p>
         TÜİK 3 Kasım&apos;da Ekim enflasyonunu açıkladı ve Kasım&apos;da
         yenilenen konut kiralarında uygulanabilecek yasal artış tavanı
         kesinleşti: <strong>%31,23</strong>. Ekim&apos;de yenilenen

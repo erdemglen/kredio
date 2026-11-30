@@ -386,6 +386,31 @@ export const RATE_HISTORY: RateSnapshot[] = [
     note:
       "TCMB politika faizi %36'da; sonraki PPK 10 Aralık, Kasım enflasyonu 3 Aralık Perşembe 10:00'da. BDDK 19 Kasım'da iki karar aldı (BDDK sitesinde 20 Kasım'da yayımlandı, ikisinde de yürürlük tarihi belirtilmemiş): 11604 sayılı kararla konut kredisinde kredi/değer oranının %75 azaltılması yalnız kendisi, eşi veya 18 yaş altı çocuklarıyla birlikte en az iki konutu olanlara uygulanacak (2023'ten beri en az bir konut yetiyordu); tek konutu olan ikinci evini 11364 sayılı kararın tam oranlarıyla (5 milyon TL'ye kadar A-B sınıfında %90) finanse edebilecek. 11605 sayılı kararla kredi kartı asgari ödeme oranı limiti 100.000-200.000 TL arasındaki kartlarda %40'tan %30'a indi; 100.000 TL ve altı %20, 200.000 TL üstü %40. TCMB'nin Kasım Piyasa Katılımcıları Anketi'nde (13 Kasım) Kasım ayı TÜFE beklentisi %1,09, Aralık %0,84, 2026 yıl sonu %30,04 (önceki %29,63); 10 Aralık için politika faizi beklentisi %35. Paratic'in derlemesinde (13 Kasım) 12 kurumdan 9'u 100 baz puan indirim, Garanti BBVA Yatırım, Goldman Sachs ve BBVA Research sabit bekliyor. Vitrin: konut (Kuveyt Türk %2,87, Ziraat Bankası ve Ziraat Katılım %2,89) ve taşıt (Vakıf Katılım %3,14, Kuveyt Türk %3,24) değişmedi. İhtiyaçta GSPara ve Fenerpara %2,49 ile önde; Enpara 12 ay vadede %2,79'dan %3,59'a çıktı, Alternatif Bank %3,19'dan %2,99'a, Odeabank %3,19'dan %3,05'e, Akbank %3,69'dan %3,59'a, Kuveyt Türk %3,77'den %3,47'ye indi; Fibabanka listede görünmüyor. Hesapkurdu piyasa ortalaması (20 Kasım) ihtiyaçta %3,39'dan %3,47'ye çıktı, konutta %3,52, taşıtta %3,76'da sabit. TCMB haftalık verisine göre 13 Kasım haftasında konut kredisi %41,35 (+2 baz puan), ihtiyaç %60,01 (+81 baz puan), taşıt %41,77 (+261 baz puan), TL ticari kredi %48,99 (-408 baz puan), TL mevduat %41,68 (-36 baz puan); değişimler 6 Kasım kaydıyla tutarlı. BDDK'ya göre 13 Kasım itibarıyla konut kredisi bakiyesi 859 milyar TL. Sonraki haftalık veri 26 Kasım'da.",
   },
+  {
+    date: "2026-11-30",
+    policyRate: 36,
+    konut: {
+      min: 2.85,
+      avg: 3.45,
+      source:
+        "Akbank (en uygun, 1.000.000 TL / 120 ay, 30 Kasım), Hesapkurdu.com piyasa ortalaması (27 Kasım)",
+    },
+    ihtiyac: {
+      min: 2.49,
+      avg: 3.43,
+      source:
+        "GSPara ve Fenerpara (en uygun, 100.000 TL / 12 ay, 30 Kasım), Hesapkurdu.com piyasa ortalaması (27 Kasım)",
+    },
+    tasit: {
+      min: 3.14,
+      avg: 3.73,
+      source:
+        "Vakıf Katılım (en uygun taşıt finansmanı, 200.000 TL / 48 ay, 30 Kasım), Hesapkurdu.com piyasa ortalaması (27 Kasım)",
+    },
+    nextPpkDate: "2026-12-10",
+    note:
+      "TCMB politika faizi %36'da; sonraki PPK 10 Aralık, Kasım enflasyonu 3 Aralık Perşembe 10:00'da (Aralık kira artış tavanı aynı veriyle belli olacak). Kasım TÜFE beklentileri: TCMB Piyasa Katılımcıları Anketi %1,09, AA Finans anketi (27 Kasım, 20 ekonomist) ortalama %1,13 (aralık %0,80-1,80), Bloomberg HT anketi medyanı %1,10; AA Finans'ta yıllık beklenti %30,10, yıl sonu %29,94. Kredio hesabıyla Kasım %1,09 gelirse Aralık kira tavanı ~%31,13. Vitrin: konutta Akbank %3,15'ten %2,85'e inerek listenin başına geçti (Kuveyt Türk %2,87, Ziraat Bankası ve Ziraat Katılım %2,89); Garanti BBVA Kasım başındaki %3,13'ten %2,99'a inmiş (değişikliğin tarihi belirtilmemiş). İhtiyaçta GSPara ve Fenerpara %2,49 ile önde; QNB %2,84, getirfinans %2,89, Odeabank %3,05'ten %2,99'a indi, Alternatif Bank %2,99'dan %3,29'a, Akbank %3,59'dan %3,69'a çıktı; Kuveyt Türk %3,47 ve Enpara %3,59'da değişmedi. Taşıtta Vakıf Katılım %3,14, Kuveyt Türk %3,24; Ziraat Bankası, ING, Dünya Katılım ve Garanti BBVA %3,29. Hesapkurdu ortalaması (27 Kasım) konutta %3,52'den %3,45'e, ihtiyaçta %3,47'den %3,43'e, taşıtta %3,76'dan %3,73'e indi. TCMB haftalık verisine göre (26 Kasım'da yayımlandı) 20 Kasım haftasında konut kredisi %41,40 (+5 baz puan), ihtiyaç %59,26 (-75 baz puan), taşıt %42,03 (+26 baz puan), TL ticari kredi %51,73 (+274 baz puan), TL mevduat %41,62 (-6 baz puan); değişimler 13 Kasım kaydıyla tutarlı. Sonraki haftalık veri 3 Aralık'ta.",
+  },
 ];
 
 export function latestRates(): RateSnapshot {

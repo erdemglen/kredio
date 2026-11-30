@@ -41,6 +41,17 @@ export default function Page() {
   return (
     <PostLayout post={getPost(SLUG)} sources={SOURCES}>
       <p>
+        <strong>Güncelleme (30 Kasım 2026):</strong>{" "}Aşağıdaki taksit
+        tablosu 23 Kasım oranlarıyla (en uygun %2,87, ortalama %3,52)
+        hesaplandı. 30 Kasım itibarıyla en uygun teklif Akbank&apos;ta
+        %2,85, Hesapkurdu ortalaması %3,45. Güncel banka tablosu ve 2-3
+        milyon TL&apos;lik kredilerde yeni taksitler için{" "}
+        <a href="/blog/konut-kredisi-faiz-oranlari-kasim-sonu-2026">
+          Kasım sonu konut kredisi
+        </a>{" "}
+        yazımıza bakın.
+      </p>
+      <p>
         BDDK, 19 Kasım 2026 tarihli ve <strong>11604</strong>{" "}sayılı
         kararıyla ikinci ev alırken konut kredisinin önündeki en büyük engeli
         daralttı. Ağustos 2023&apos;ten beri kendisinin, eşinin veya 18 yaş
